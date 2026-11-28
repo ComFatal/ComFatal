@@ -1,192 +1,145 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ComFatal — EVE Online tools built with Claude Code.">
+    <title>ComFatal — EVE Online tools</title>
+    <link rel="icon" href="./images/emblem.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Titillium+Web:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./main.css">
-    <link rel="stylesheet" media="screen and (max-width: 952px)" href="./main.css">
-    <link rel="icon" href="./images/user.svg">
-    <title>CV 2022-2023</title>
 </head>
 <body>
-    <header>
-        <a href="" class="h1">Matthieu Cusse</a>
-        <img id="hamburger_menu" src="./images/menu.svg" alt="menu hamburger" onclick="onClickHamburgerMenu()">
-        <div id="leave_menu" onclick="onClickHamburgerMenu()"></div>
-        <div id="menu">
-            <a class="menu_item" href="#formation_section" onclick="onClickMenuItem(this)" onmouseover="displayPoint(this)" onmouseout="disappearPoint(this)">
-                <div id="formation">
-                    <div>Formation</div>
-                    <div class="marker"></div>
-                </div>
-            </a>
-            <a class="menu_item" href="#experience_section" onclick="onClickMenuItem(this)" onmouseover="displayPoint(this)" onmouseout="disappearPoint(this)">
-                <div id="experience">
-                    <div>Expérience</div>
-                    <div class="marker"></div>
-                </div>
-            </a>
-            <a class="menu_item" href="#language_section"  onclick="onClickMenuItem(this)" onmouseover="displayPoint(this)" onmouseout="disappearPoint(this)">
-                <div id="language">
-                    <div>Langue</div>
-                    <div class="marker"></div>
-                </div>
-            </a>
-            <a class="menu_item" href="#skill_section"  onclick="onClickMenuItem(this)" onmouseover="displayPoint(this)" onmouseout="disappearPoint(this)">
-                <div id="skill">
-                    <div>Compétence</div>
-                    <div class="marker"></div>
-                </div>
-            </a>
-            <a class="menu_item" href="#interest_section"  onclick="onClickMenuItem(this)" onmouseover="displayPoint(this)" onmouseout="disappearPoint(this)">
-                <div id="interest">
-                    <div>Centre d'intérêt</div>
-                    <div class="marker"></div>
-                </div>
-            </a>
-        </div>
-    </header>
-    <section id="top">
-        <div>
-            <img id="profil_picture" src="./images/profil.jpg" alt="photo de profile" onclick="onClickHamburgerMenu()">
-        </div>
-        <div id="about">
-            <h1>Matthieu Cusse</h1>
-            <p>23 ans</p>
-            <p>Technicien en télécommunication et réseau</p>
-            <p>+32494256571</p>
-            <p>Permit B et véhiculé</p>
-        </div>
-    </section>
-    <section id="formation_section" class="content">
-        <h2>Formation</h2>
-        <table class="max_width">
-            <tr>
-                <td>
-                    <div class="year"><span class="current_year"></span></div>
-                </td>
-                <td></td>
-            </tr>
-            <tr class="period">
-                <td>
-                    <div class="vertical_bar"></div>
-                </td>
-                <td>
-                    <div class="row_content">
-                        <h3>Haute Ecole en Hainaut,Mons</h3>
-                        <p>Bachelier 2 : Informatique télécomunication et réseau , finalité Sécurité</p>
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <div class="year"><span>2020</span></div>
-                </td>
-                <td></td>
-            </tr>
-            <tr class="period">
-                <td>
-                    <div class="vertical_bar"></div>
-                </td>
-                <td>
-                    <div class="row_content">
-                        <h3>APM Ecole Technique,Mons-Belgique</h3>
-                        <p>Obtention du diplôme qualificatif de technicien en Informatique</p>    
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <div class="year"><span>2019</span></div>
-                </td>
-                <td></td>
-            </tr>
-            <tr class="period">
-                <td>
-                    <div class="vertical_bar"></div>
-                </td>
-                <td></td>
-            </tr>
-            <tr>
-                <td><div class="year invisible visible"><span>2017</span></div></td>
-                <td>
-                    <div class="row_content invisible visible">
-                        <h3>Academie de Musique de La Bouverie</h3>
-                        <p>Optention du diplôme de transition 5 Solfège et de transition 3 de Trompette</p>    
-                    </div>
-                </td>
-            </tr>
-        </table>
-        <div class="end_of_section"></div>
-    </section>
-    <section id="experience_section" class="content invisible visible">
-        <h2>Expériences Professionnelle</h2>
-        <div class="carousel">
-            <div class="arrow previous"><img onclick="previousExp()" src="./images/arrow-left.svg" alt="previous content"/></div>
-            <div id="carousel_content"></div>
-            <div class="arrow next" ><img onclick="nextExp()" src="./images/arrow-right.svg" alt="next content"/></div>
-        </div>
-        <div class="end_of_section"></div>
-    </section>
-    <section id="language_section" class="content invisible visible">
-        <h2>Langue</h2>
-        <table>
-            <tr>
-                <td><b>Français</b></td>
-                <td>
-                    <div class="meter">
-                        <div class="level">100%</div>
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td><b>Anglais</b></td>
-                <td>
-                    <div class="meter">
-                        <div class="level">90%</div>
-                    </div>
-                </td>
-            </tr>
-        </table>
-        <div class="end_of_section"></div>
-    </section>
-    <section id="skill_section" class="content invisible visible">
-        <h2>Compétence</h2>
-        <div id="skill_list">
-            <div class="skill">
-                <img src="./images/spreadsheet.svg" alt="Google sheet icon">
-                <p>Google Sheet</p>
-            </div>
-            <div class="skill">
-                <img src="./images/html.svg" alt="HTML icon">
-                <p>HTML</p>
-            </div>
-            <div class="skill">
-                <img src="./images/css.svg" alt="CSS icon">
-                <p>CSS</p>
-            </div>
-            <div class="skill">
-                <img src="./images/database.svg" alt="MySQL icon">
-                <p>MySQL</p>
-            </div>
-            <div class="skill">
-                <img src="./images/network.svg" alt="Network icon">
-                <p>Télécommunication et réseaux</p>
-            </div>
-        </div>
-        <div class="end_of_section"></div>
-    </section>
-    <section id="interest_section" class="content">
-        <h2>Centre d'intérêt</h2>
-        <ul>
-            <li>Compétition E-Sportive</li>
-            <li>Pokémon</li>
-            <li>Eve online</li> 
-        </ul>
-    </section>
-    <script src="./jquery-3.6.0.min.js"></script>
-    <script src="./experience.js"></script>
-    <script src="./main.js"></script>
+    <canvas id="starfield" aria-hidden="true"></canvas>
 
+    <header class="hud-bar">
+        <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>ComFatal</span>
+        </a>
+        <button id="menu_toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu">
+            <a href="#projects">Projects</a>
+            <a href="#stack">Stack</a>
+            <a href="https://github.com/ComFatal" class="external">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+        <section id="top" class="hero">
+            <div class="emblem" aria-hidden="true">
+                <div class="emblem-ring"></div>
+                <svg viewBox="0 0 120 120">
+                    <polygon points="60,10 103,35 103,85 60,110 17,85 17,35" class="hex"/>
+                    <rect x="46" y="46" width="28" height="28" transform="rotate(45 60 60)" class="core"/>
+                </svg>
+            </div>
+            <div class="panel hero-info reveal">
+                <div class="panel-label">Capsuleer file <span class="status"><i></i>Online</span></div>
+                <h1>ComFatal</h1>
+                <p class="subtitle">Building EVE Online tools with Claude Code</p>
+                <p class="lead">
+                    I make small, practical tools for EVE pilots, mostly for industry and mining.
+                    Everything here is pair-programmed with Claude Code and runs on CCP's public data:
+                    ESI, SSO and the Static Data Export.
+                </p>
+                <dl class="stats">
+                    <div><dt>Focus</dt><dd>Industry &amp; mining</dd></div>
+                    <div><dt>Built with</dt><dd>Claude Code</dd></div>
+                    <div><dt>Data</dt><dd>ESI · SSO · SDE</dd></div>
+                    <div><dt>Active projects</dt><dd>2</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Active projects</h2>
+
+            <article class="panel project reveal">
+                <div class="project-media duo">
+                    <img src="./images/duck-panic.png" alt="Industrial Duck Panic main screen with the PANIC button">
+                    <img src="./images/duck-panic-tackled.png" alt="Industrial Duck Panic showing a TACKLED alert">
+                </div>
+                <div class="project-info">
+                    <div class="panel-label">Windows app <span class="hint">#01</span></div>
+                    <h3>Industrial Duck Panic</h3>
+                    <p>
+                        Discord alerts for industrial pilots flying a Porpoise, an Orca or a Rorqual.
+                        Get tackled, hit PANIC, lose your ship: your corp or alliance knows within seconds.
+                    </p>
+                    <ul class="features">
+                        <li>Detects warp scramblers and disruptors, and sends one Discord message per tackle</li>
+                        <li>A big red PANIC button under a glass cover (Rorqual only)</li>
+                        <li>Sends an automatic alert if your ship is lost</li>
+                        <li>EVE SSO login with three read-only scopes, plus built-in updates</li>
+                    </ul>
+                    <ul class="tags">
+                        <li>C#</li><li>.NET 10</li><li>WPF</li><li>Velopack</li><li>ESI · SSO</li><li>Discord</li>
+                    </ul>
+                    <div class="actions">
+                        <a class="btn primary" href="https://github.com/ComFatal/rorqual-panic/releases/latest">Download</a>
+                        <a class="btn" href="https://github.com/ComFatal/rorqual-panic">Source</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="panel project flip reveal">
+                <div class="project-media">
+                    <img src="./images/mining-calculator.png" alt="EVE Mining Scan Calculator showing a scanned grid with raw and reprocessed values">
+                </div>
+                <div class="project-info">
+                    <div class="panel-label">Web page <span class="hint">#02</span></div>
+                    <h3>Mining Scan Calculator</h3>
+                    <p>
+                        Paste your in-game mining scanner and see what the grid is worth,
+                        raw or reprocessed, at Jita prices. No login, no server.
+                    </p>
+                    <ul class="features">
+                        <li>Shows the raw and reprocessed value of each rock, plus ISK per m³</li>
+                        <li>Yield settings for facility, rigs, security, skills, implant and tax</li>
+                        <li>Pick up to 3 minerals to rank the rocks worth mining first</li>
+                        <li>New ores are looked up live, so CCP patches don't break it</li>
+                    </ul>
+                    <ul class="tags">
+                        <li>JavaScript</li><li>Python</li><li>ESI market</li><li>SDE</li>
+                    </ul>
+                    <div class="actions">
+                        <a class="btn primary" href="https://github.com/ComFatal/mining-calculator">Source</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ================= STACK ================= -->
+        <section id="stack" class="panel reveal">
+            <h2 class="panel-label">Current fit <span class="hint">Modules online</span></h2>
+            <ul class="modules">
+                <li class="hi"><b>Claude Code</b><span>Pair-programming</span></li>
+                <li><b>C# · .NET</b><span>Desktop apps</span></li>
+                <li><b>WPF</b><span>Windows UI</span></li>
+                <li><b>JavaScript</b><span>Web tools</span></li>
+                <li><b>Python</b><span>Data pipelines</span></li>
+                <li><b>EVE ESI · SSO</b><span>Live game data</span></li>
+                <li><b>EVE SDE</b><span>Static data</span></li>
+                <li><b>Discord</b><span>Webhooks</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-row">
+            <a href="https://github.com/ComFatal">github.com/ComFatal</a>
+            <span>Fly safe o7</span>
+        </div>
+        <p class="legal">EVE Online and related marks are property of CCP hf. These tools are fan-made and not affiliated with or endorsed by CCP.</p>
+    </footer>
+
+    <script src="./main.js"></script>
 </body>
+</html>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <radialGradient id="nebulaA" cx="82%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#2a6e9e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#04070c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaB" cx="10%" cy="90%" r="50%">
+      <stop offset="0" stop-color="#c8782a" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#04070c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#4fd1e8"/>
+      <stop offset="1" stop-color="#4fd1e8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .t  { font-family: 'Rajdhani', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .tw { animation: tw 3s ease-in-out infinite; }
+      .tw2 { animation: tw 4.5s ease-in-out infinite 1s; }
+      .ring { transform-origin: 1010px 150px; animation: spin 20s linear infinite; }
+      .dot { animation: tw 2s ease-in-out infinite; }
+      @keyframes tw { 50% { opacity: 0.25; } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <path d="M18 0 H1200 V282 L1182 300 H0 V18 Z" fill="#04070c"/>
+  <rect width="1200" height="300" fill="url(#nebulaA)"/>
+  <rect width="1200" height="300" fill="url(#nebulaB)"/>
+
+  <!-- stars -->
+  <g fill="#fff">
+    <circle class="tw"  cx="60"   cy="40"  r="1.2"/><circle class="tw2" cx="140"  cy="230" r="0.8"/>
+    <circle class="tw2" cx="230"  cy="70"  r="1"/>  <circle class="tw"  cx="320"  cy="270" r="1.3"/>
+    <circle class="tw"  cx="410"  cy="30"  r="0.7"/><circle class="tw2" cx="560"  cy="275" r="1"/>
+    <circle class="tw2" cx="600"  cy="45"  r="1.4"/><circle class="tw"  cx="690"  cy="280" r="0.8"/>
+    <circle class="tw"  cx="760"  cy="20"  r="1"/>  <circle class="tw2" cx="840"  cy="240" r="1.2"/>
+    <circle class="tw2" cx="900"  cy="60"  r="0.8"/><circle class="tw"  cx="1120" cy="40"  r="1.1"/>
+    <circle class="tw"  cx="1160" cy="250" r="0.9"/><circle class="tw2" cx="1080" cy="270" r="1.3"/>
+    <circle class="tw"  cx="560"  cy="130" r="0.6"/><circle class="tw2" cx="780"  cy="150" r="0.7"/>
+  </g>
+
+  <!-- HUD frame -->
+  <path d="M18 1 H1199 V282 L1182 299 H1 V18 Z" fill="none" stroke="#6ec8e1" stroke-opacity="0.3"/>
+  <path d="M1170 12 H1188 V30" fill="none" stroke="#4fd1e8" stroke-width="2"/>
+  <path d="M12 270 V288 H30" fill="none" stroke="#4fd1e8" stroke-width="2"/>
+
+  <!-- text -->
+  <g class="t">
+    <text x="70" y="88" fill="#4fd1e8" font-size="16" font-weight="700" letter-spacing="5">CAPSULEER FILE</text>
+    <rect x="70" y="100" width="300" height="1" fill="url(#fade)"/>
+    <text x="70" y="172" fill="#eaf6fb" font-size="72" font-weight="700" letter-spacing="8">COMFATAL</text>
+    <text x="70" y="212" fill="#e8a33d" font-size="22" letter-spacing="2">Building EVE Online tools with Claude Code</text>
+    <circle class="dot" cx="76" cy="244" r="5" fill="#4ee88a"/>
+    <text x="90" y="250" fill="#7d909d" font-size="15" letter-spacing="4">ONLINE · INDUSTRY · MINING · ESI</text>
+  </g>
+
+  <!-- emblem -->
+  <g class="ring" fill="none">
+    <circle cx="1010" cy="150" r="92" stroke="#6ec8e1" stroke-opacity="0.35"/>
+    <path d="M1010 58 A92 92 0 0 1 1102 150" stroke="#4fd1e8" stroke-width="2"/>
+    <path d="M1010 242 A92 92 0 0 1 918 150" stroke="#e8a33d" stroke-width="2"/>
+  </g>
+  <circle cx="1010" cy="150" r="74" fill="none" stroke="#6ec8e1" stroke-opacity="0.2" stroke-dasharray="4 6"/>
+  <polygon points="1010,95 1058,122 1058,178 1010,205 962,178 962,122" fill="#4fd1e8" fill-opacity="0.08" stroke="#4fd1e8" stroke-width="1.5"/>
+  <rect x="996" y="136" width="28" height="28" transform="rotate(45 1010 150)" fill="none" stroke="#e8a33d" stroke-width="2"/>
+</svg>
